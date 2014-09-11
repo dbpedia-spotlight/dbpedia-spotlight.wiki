@@ -1,4 +1,6 @@
-##Statistical 
+##Statistical
+
+(This is the current version, which is powering the demonstrations)
 
 If you use this work in your research, please cite:
 
