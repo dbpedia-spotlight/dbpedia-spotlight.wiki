@@ -77,8 +77,8 @@ If you are interested in playing with the graph. I have gathered a few graphs I 
 
 1. __English Files__
    * Can be found [here] (http://cairo.lti.cs.cmu.edu/~hector/data/dbpedia_data/en/) 
-   * The compressed graph graph.tar.gz] has everything except the co-occs-count.tsv
+   * The compressed graph graph.tar.gz has everything except the co-occs-count.tsv
 
 2. __Spanish Files__
    * Can be found [here] (http://cairo.lti.cs.cmu.edu/~hector/data/dbpedia_data/es/)
-   * The compressed graph graph.tar.gz] has everything except the co-occs-count.es.tsv.tar.gz
+   * The compressed graph graph.tar.gz has everything except the co-occs-count.es.tsv.tar.gz
