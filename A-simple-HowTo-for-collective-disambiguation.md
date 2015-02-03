@@ -31,13 +31,11 @@ The followings are the settings of the tested environment:
     * The other properties directories are all relevant paths to the root directory ```org.dbpedia.spotlight.graph.dir```. The simple way is to leave them as they are.
 
 ## Run Disambiguation Only
-To run the disambiguation task only, you need to download two files and uncompressed them (processing under compression have not yet been implemented), remember to edit the properties to point to the location of these files.
+To run the disambiguation task only, you need to download two files and uncompressed them, remember to edit the properties to point to the location of these files.
 
-1. [uriMap.tsv](https://dl.dropbox.com/u/9546713/downloads/uriMap.tsv.tar.gz) (45.8 MB, 110.5MB uncompressed)
-2. [semantic graph folder](http://dl.dropbox.com/u/9546713/downloads/semantic.tar.gz) (168 MB, 205.7 MB uncompressed)
+1. [uriMap.tsv](http://cairo.lti.cs.cmu.edu/~hector/data/dbpedia_data/en/uriMap.tsv.tar.gz) (45.8 MB, 110.5MB uncompressed)
+2. [semantic graph folder](http://cairo.lti.cs.cmu.edu/~hector/data/dbpedia_data/en/semantic.tar.gz) (168 MB, 205.7 MB uncompressed)
 (all files should be under the same folder)
-
-With the old semantic graph folder you need to edit semanticGraph.properties and set the path for ```underlyinggraph```. The newest file will use relevant path which will save the effort.
 
 You can then skip the Graph Generation section and run the disambiguator at the disambiguation section.
 
@@ -74,11 +72,13 @@ To shorten the running time, the current implementation finish all basic graph a
 
 Currently GraphBaseDisambiguator is integrated into Core module, and an run example can be seen in [EvaluateSpotlightModel.scala#l66](https://github.com/caizhiwei/dbpedia-spotlight/blob/collective/eval/src/main/scala/org/dbpedia/spotlight/evaluation/EvaluateSpotlightModel.scala#l66)
 
-## List of downloads
-There are a few files available for public download to save the time:
+## More Downloads 
+If you are interested in playing with the graph. I have gathered a few graphs I generated for public download to save the time:
 
 1. __English Files__
-   * [The compressed graph folder] (https://dl.dropbox.com/u/9546713/downloads/graph.tar.gz) (Has everything except the co-occs-count.tsv)
+   * Can be found [here] (http://cairo.lti.cs.cmu.edu/~hector/data/dbpedia_data/en/) 
+   * The compressed graph graph.tar.gz] has everything except the co-occs-count.tsv
 
 2. __Spanish Files__
-   * [Co-occs-count.tsv in Spanish](https://dl.dropbox.com/u/9546713/downloads/co-occs-count.es.tsv.tar.gz)
+   * Can be found [here] (http://cairo.lti.cs.cmu.edu/~hector/data/dbpedia_data/es/)
+   * The compressed graph graph.tar.gz] has everything except the co-occs-count.es.tsv.tar.gz
