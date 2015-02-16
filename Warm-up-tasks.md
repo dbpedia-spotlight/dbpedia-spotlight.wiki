@@ -27,6 +27,11 @@ If you are going to work on the tool generating the models out of a Wikipedia Du
  - Try some of the examples, run them locally on your IDE
  - Setup a local spark master and try submitting some of the packaged examples via the submit script
 
+
+### Data in the Models
+
+If you want to peek on how is the data in the models stored, what data is saved in each of the stores have a play with [Model Editor] (https://github.com/idio/spotlight-model-editor).
+
 ## Would be cool to have
 
 Look for tasks in our [**issue tracker**](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/), assign yourself, if nobody already is, and start discussing/working on the issue.
