@@ -21,7 +21,7 @@ You will quickly fall in love with the elegance of Scala's functional programmin
 
 ### Spark
 If you are going to work on the tool generating the models out of a Wikipedia Dump It would be best to get familiar with [Spark](https://spark.apache.org/) as well.
-[Their youtube channel](https://www.youtube.com/user/TheApacheSpark) offers some good material to get a grasp of its concepts.
+[Spark's youtube channel](https://www.youtube.com/user/TheApacheSpark) offers some good material to get a grasp of its concepts.
  
  - Check how to set up a Simple project using Spark and [SBT](http://www.scala-sbt.org/)
  - Try some of the examples, run them locally on your IDE
