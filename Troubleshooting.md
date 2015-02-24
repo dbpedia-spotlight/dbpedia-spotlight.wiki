@@ -93,3 +93,6 @@ Exception in thread "main" java.nio.charset.MalformedInputException: Input lengt
     cp surfaceForms.tsv surfaceForms.iso.tsv
     iconv -f  ISO-8859-1 -t UTF-8 surfaceForms.iso.tsv > surfaceForms.tsv
 
+If the above does not work, try the following:
+
+    java -Dfile.encoding=utf-8 -jar dbpedia-spotlight-0.7.jar de http://localhost:2222/rest/
