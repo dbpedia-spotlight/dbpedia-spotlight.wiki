@@ -62,8 +62,8 @@ If your input text is long, you may prefer using POST instead of GET.
 curl -i -X POST \
     -H "Accept:application/json" \
     -H "content-type:application/x-www-form-urlencoded" \
-    -d disambiguator=Document&confidence=-1&support=-1&text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package" \
-       http://spotlight.dbpedia.org/dev/rest/annotate/
+    -d "disambiguator=Document&confidence=-1&support=-1&text=President%20Obama%20called%20Wednesday%20on%20Congress%20to%20extend%20a%20tax%20break%20for%20students%20included%20in%20last%20year%27s%20economic%20stimulus%20package" \
+       http://spotlight.dbpedia.org/rest/annotate/
 </pre>
 Please note that you *must* use content-type ``application/x-www-form-urlencoded`` for POST requests.
 
