@@ -7,6 +7,8 @@ Getting Stared:
 - Playing with Spotlight demo (http://dbpedia-spotlight.github.io/demo/)
 - Compile / run it locally
 - Checking the issue pages 
+- [A Generative Entity-Mention Model for Linking Entities with
+Knowledge Base](https://aclweb.org/anthology/P/P11/P11-1095.pdf) explains the main ideas behind spotlight
 - Understanding what data is saved and how stores work. Take a look at:  [model editor post](http://engineering.idioplatform.com/2015/02/23/spotlight-model-editor.html) 
 
 ### Documentation
