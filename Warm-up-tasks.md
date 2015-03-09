@@ -2,6 +2,13 @@ If you are going to develop with the DBpedia Spotlight team, it is important tha
 
 ## Everybody should do 
 
+Getting Stared:
+
+- Playing with Spotlight demo (http://dbpedia-spotlight.github.io/demo/)
+- Compile / run it locally
+- Checking the issue pages 
+- Understanding what data is saved and how stores work. Take a look at:  [model editor post](http://engineering.idioplatform.com/2015/02/23/spotlight-model-editor.html) 
+
 ### Documentation
 The best warm up task is to polish the user documentation. Read it up, ask questions, add the answers to these questions to the documentation so that the next guy doesn't have to ask them.
 
