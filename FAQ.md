@@ -25,11 +25,12 @@
 
 ### Spotlight 0.6 vs Spotlight 0.7
 >There are two statistical versions (0.6 & 0.7).
-#### 0.6
+
+>#### 0.6
 > - It's the first version to introduce the statistical models
 > - It uses less memory than the Lucene version. 
 
->Just as an example, a production server using the big english model, while also handling a few hundreds >of transactions requieres at least a max heap of: `15360M`.
+>Just as an example, a production server using the big english model, while also handling a few hundreds of transactions requieres at least a max heap of: `15360M`.
 >The Memory footprint depends on the language model being used.
 
 >If you are using this version, you will need the following files:
@@ -38,10 +39,10 @@
 > - [Spotlight 0.6 jar](http://spotlight.sztaki.hu/downloads/version-0.1/dbpedia-spotlight.jar)
 > - [Spotlight 0.6 deb](http://spotlight.sztaki.hu/downloads/version-0.1/dbpedia-spotlight-0.6.deb)
 
-#### 0.7
+>#### 0.7
 >- Introduced some changes in the way the counts are stored in order to save a significant amount of memory
 >- It uses a FSA to match surface forms
->- It handles lowercases and variations of surface Forms better by introducing a new store, and allowing >non exact matches
+>- It handles lowercases and variations of surface Forms better by introducing a new store, and allowing   non exact matches
 >- It requires Java 8
 
 >Just as an example, a production server using the big english model, while also handling a few hundreds >of transactions requires a heap between 7G and 9G. The Memory footprint depends on the language model >being used.
@@ -58,6 +59,10 @@
 > *text/xml
 > *application/json
 > Please check this [link](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/User's-manual) for more examples
+
+### What are the differences in the models available? what does "en_2+2" stands for?
+> The numbers in the model names stand for cut-offs in terms of counts, so 2+3 stands for: minimum count of a surface form=2, minimum count of a context word=3.
+> Higher minimum counts mean that more sf-entity and sf-context word combinations are left out of the model.
 
 ### What are the projects using spotlight?
 > [Projects, Citations, Videos and Ideas](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Known-uses)
