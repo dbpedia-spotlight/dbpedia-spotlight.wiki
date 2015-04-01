@@ -4,7 +4,9 @@ With this setup, I have created data models for the German language.
 ## Hardware setup
 
 I use a machine with 32 GB RAM and amd processors.
+
 Operating system is openSUSE 12.3.
+
 Java VM is OpenJDK 1.7.0_51.
 
 ## Change index_db.sh
