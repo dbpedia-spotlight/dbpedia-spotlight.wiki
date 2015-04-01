@@ -37,4 +37,4 @@ The reason is given above.
 
 ## Run the pig scripts
 
-Now you are able to run the apache pig scripts by calling index_db.sh and by setting the -l option for local mode.
+Now you are able to run the apache pig scripts in local mode by calling index_db.sh and by setting the -l option for local mode.
