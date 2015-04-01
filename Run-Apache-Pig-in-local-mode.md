@@ -1,0 +1,1 @@
+This is a guide, how to run Apache Pig in local mode.
