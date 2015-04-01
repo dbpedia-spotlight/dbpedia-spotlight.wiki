@@ -3,7 +3,7 @@ With this setup, I have created data models for the German language.
 
 ## Hardware setup
 
-I use a machine with 32 GB RAM and one AMD processor with several cores.
+I use a machine with 32 GB RAM and one processor with several cores.
 
 Operating system is openSUSE 12.3.
 
