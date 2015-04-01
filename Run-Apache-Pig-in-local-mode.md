@@ -3,7 +3,7 @@ With this setup, I have created data models for the German language.
 
 ## Hardware setup
 
-I use a machine with 32 GB RAM and AMD processors.
+I use a machine with 32 GB RAM and one AMD processor with several cores.
 
 Operating system is openSUSE 12.3.
 
@@ -31,7 +31,7 @@ I have changed hadoop.tmp.dir because the /tmp folder is contained in the root p
 
 I have added following line to token_counts.pig
 
-    +SET hadoop.tmp.dir '/data/tmp/hadoop-reinhard'
+    SET hadoop.tmp.dir '/data/tmp/hadoop-reinhard'
 
 The reason is given above.
 
