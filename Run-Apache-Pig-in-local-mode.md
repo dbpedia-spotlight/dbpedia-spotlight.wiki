@@ -14,6 +14,6 @@ I have added following lines to names_and_entities.pig
     %default JAVA_XMX 4g
     SET mapreduce.map.java.opts -Xmx$JAVA_XMX
     SET mapreduce.reduce.java.opts -Xmx$JAVA_XMX
-    
-    -- SET io.sort.mb 1024
     SET mapred.child.java.opts '-Xmx8096m';
+
+I have changed hadoop.tmp.dir because the /tmp partition is contained in the root partition and the size in not big enough.
