@@ -1,6 +1,12 @@
 This is a guide, how to run Apache Pig in local mode.
 With this setup, I have created data models for the German language. 
 
+## Hardware setup
+
+I use a machine with 32 GB RAM and amd processors.
+Operating system is openSUSE 12.3.
+Java VM is OpenJDK 1.7.0_51.
+
 ## Change index_db.sh
 
 I have added following line to index_db.sh before the pig scripts are called
