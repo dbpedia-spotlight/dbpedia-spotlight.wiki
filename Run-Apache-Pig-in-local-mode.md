@@ -3,7 +3,7 @@ With this setup, I have created data models for the German language.
 
 ## Hardware setup
 
-I use a machine with 32 GB RAM and amd processors.
+I use a machine with 32 GB RAM and AMD processors.
 
 Operating system is openSUSE 12.3.
 
@@ -25,7 +25,7 @@ I have added following lines to names_and_entities.pig
     SET mapreduce.reduce.java.opts -Xmx$JAVA_XMX
     SET mapred.child.java.opts '-Xmx8096m';
 
-I have changed hadoop.tmp.dir because the /tmp partition is contained in the root partition and the size in not big enough.
+I have changed hadoop.tmp.dir because the /tmp folder is contained in the root partition and the size is not big enough.
 
 ## Change the pig script token_counts.pig
 
