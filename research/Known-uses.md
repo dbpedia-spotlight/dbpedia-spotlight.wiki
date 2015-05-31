@@ -17,6 +17,7 @@ This page catalogs some projects that we know are using DBpedia Spotlight.
   * [PySpotlight](https://github.com/newsgrape/pyspotlight) is a thin Python wrapper around the DBpedia Spotlight REST Interface created/used by [NewsGrape.com](http://newsgrape.com).
   * [Notedlinks](http://notedlinks.com/) uses DBpedia Spotlight in their system that analyzes your pages semantically and creates in-text links that open a widget with contextual information.
   * [Faveeo](http://faveeo.com/) uses DBpedia Spotlight in their web & social media discovery and monitoring tool.
+  * [Firefox addon](https://github.com/mucaho/dbpedia-spotlight-firefox) simple Firefox addon that displays DBPedia Spotlight annotations in web pages
 
 ## Citations
   * [Who’s New in Google Summer of Code 2012](http://google-opensource.blogspot.co.uk/2012/08/whos-new-in-google-summer-of-code-2012_24.html). Post on the Google Open Source Blog.
