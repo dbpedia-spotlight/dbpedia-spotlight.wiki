@@ -8,7 +8,7 @@
 - [Glossary][glossary]
 - [User's manual][users_manual]
 - [Web application][web-application]
-- [Installation](http://www.affordablehomeinnovations.com/3d-wall-panels/)
+- [Installation][installation]
 - [Internationalization][internacionalization]
 - [Licenses][licenses]
 - [Researcher][publications]
