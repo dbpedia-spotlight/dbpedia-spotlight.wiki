@@ -8,12 +8,12 @@
 - [Glossary][glossary]
 - [User's manual][users_manual]
 - [Web application][web-application]
-- [Installation][installation]
+- [Installation](http://www.affordablehomeinnovations.com/3d-wall-panels/)
 - [Internationalization][internacionalization]
 - [Licenses][licenses]
 - [Researcher][publications]
 - [How to cite][citation]
-- [Support and Feedback][support-feedback]
+- [Support and Feedback](http://www.fixithere.net/sky-contact-number/)
 - [Troubleshooting][troubleshooting]
 - [Team][team]
 - [Acknowledgements][acknowledgements]
