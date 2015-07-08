@@ -13,7 +13,7 @@
 - [Licenses][licenses]
 - [Researcher][publications]
 - [How to cite][citation]
-- [Support and Feedback](http://www.fixithere.net/sky-contact-number/)
+- [Support and Feedback][support-feedback]
 - [Troubleshooting][troubleshooting]
 - [Team][team]
 - [Acknowledgements][acknowledgements]
