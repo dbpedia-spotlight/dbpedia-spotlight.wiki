@@ -15,4 +15,11 @@ Please add:
 - Description: 331 semantically annotated (dbpedia) documents from the yovisto blog (http://blog.yovisto.com) on history in science, technology, and art
 - Format: NIF 
 - Paper: https://nlpdbpedia2015.files.wordpress.com/2015/08/nlpdbpedia_2015_submission_7.pdf
-- Comment: (includes relevance assesments for search eval)
+- Comment: (includes relevance assessments for search eval)
+
+## Other (TODO)
+- ERD
+- MSM
+- TAC/KBP
+- AIDA/CoNLL
+- CSAW
