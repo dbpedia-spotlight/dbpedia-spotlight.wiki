@@ -15,7 +15,10 @@ The DBpedia Spotlight team includes the names cited below. Individual contributi
 
 **Google Summer of Code Students**
 
+* Philip Dowling
+* Naveen Madhire
+* Zhiwei Cai
 * [Chris Hokamp](http://dataflood.wordpress.com/) (University of North Texas)
 * Hector
 * Dirk Weissenborn
-* Jo Daiber
+* [Joachim Daiber](http://www.jodaiber.de)
