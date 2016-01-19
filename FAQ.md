@@ -1,15 +1,15 @@
 # FAQ
 
-### What is DBPedia?
+### What is DBpedia?
 > DBpedia is a crowd-sourced community effort to extract structured information from Wikipedia and make this information available on the Web. DBpedia allows you to ask sophisticated queries against Wikipedia, and to link the different data sets on the Web to Wikipedia data. Furthermore, it might inspire new mechanisms for navigating, linking, and improving the encyclopedia itself.
 
 ### How large is DBPedia's knowlegde base?
 > The English version of the DBpedia knowledge base describes 4.58 million things, out of which 4.22 million are classified in a consistent ontology, including 1,445,000 persons, 735,000 places (including 478,000 populated places), 411,000 creative works (including 123,000 music albums, 87,000 films and 19,000 video games), 241,000 organizations (including 58,000 companies and 49,000 educational institutions), 251,000 species and 6,000 diseases. In addition, there are localized versions of DBpedia in 125 languages. All these versions together describe 38.3 million things, out of which 23.8 million are localized descriptions of things that also exist in the English version of DBpedia.
 
-### What is DBPedia Spotlight?
+### What is DBpedia Spotlight?
 > DBpedia Spotlight is a tool for automatically annotating mentions of DBpedia resources in text, providing a solution for linking unstructured information sources to the Linked Open Data cloud through DBpedia.
 
-### How to install DBPedia Spotlight?
+### How to install DBpedia Spotlight?
 > [Installation Steps](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Installation)
 
 ### Why to move to the Statistical Version?
@@ -20,7 +20,7 @@
 > * Uses much less RAM
 
 ### What is the current version of DBPedia Spotlight?
-> The current version of DBPedia Spotlight is currently V0.7 updated in July 2014 from V0.6 .   
+> The current version of DBpedia Spotlight is currently V0.7 updated in July 2014 from V0.6 .   
 > Please check the [Release Notes](https://github.com/dbpedia-spotlight/dbpedia-spotlight/releases/tag/release-0.7) for more info.
 
 ### Spotlight 0.6 vs Spotlight 0.7
@@ -64,9 +64,9 @@
 > The numbers in the model names stand for cut-offs in terms of counts, so 2+3 stands for: minimum count of a surface form=2, minimum count of a context word=3.
 > Higher minimum counts mean that more sf-entity and sf-context word combinations are left out of the model.
 
-### What are the projects using spotlight?
+### What are the projects using Spotlight?
 > [Projects, Citations, Videos and Ideas](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Known-uses)
 
-### What citations to use while using spotlight in research work?
+### What citations to use while using Spotlight in research work?
 > [Citations](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Citation)
 
