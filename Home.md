@@ -8,7 +8,7 @@
 This is the main page for the DBpedia Spotlight documentation. Some shortcuts are presented below:
 
 If you are a **user**, you may want to check:
-* [Web Application](http://spotlight.dbpedia.org/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://spotlight.dbpedia.org/demo/
+* [Web Application](http://dbpedia-spotlight.github.io/demo/): we prepared a HTML+Javascript interface to show you how DBpedia Spotlight works: http://dbpedia-spotlight.github.io/demo/
 * [[Web Service]]: RESTful interface that takes text as input and returns annotated text as output.
 * Would you like to install it in your server? See: [[Installation]]
 
