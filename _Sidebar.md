@@ -93,7 +93,7 @@
 [build-from-source-with-maven]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Build-from-Source-with-Maven "Build-from-Source-with-Maven"
 [annotation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Annotation "Annotation"
 [a-simple-howto-for-collective-disambiguation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/A-simple-HowTo-for-collective-disambiguation "A-simple-HowTo-for-collective-disambiguation"
-[web-application]: http://spotlight.dbpedia.org/demo/ "Demo"
+[web-application]: http://dbpedia-spotlight.github.io/demo/ "Demo"
 [contributing]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Contributing "Contributing"
 [statdownloads]: http://spotlight.sztaki.hu/downloads "Downloads"
 [lucenedownloads]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads "Downloads"
