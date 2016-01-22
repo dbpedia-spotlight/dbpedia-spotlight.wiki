@@ -83,7 +83,6 @@
 [esa-and-lsa-disambiguation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/ESA-and-LSA-Disambiguation "ESA-and-LSA-Disambiguation"
 [downloads]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Downloads "Donwloads"
 [disambiguation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Disambiguation "Disambiguation"
-[debian-package]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Debian-Package-Installation:-How-To "Debian Package"
 [dbpedia-spotlight-rdf-uris]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/DBpedia-Spotlight-RDF-URIs "DBpedia-Spotlight-RDF-URIs"
 [data-model]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data-Model "Data model"
 [data-generation-manual]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data-generation-manual "Data generation manual"
