@@ -1,8 +1,7 @@
 This work has been partially funded by:
 
-  * MTA Sztaki, by hosting the current production server for the internationalized statistical backend.
-![Globo.com](http://s.glbimg.com/en/ho/static/globocom2012/img/gcom_marca_og.jpg)
-  * [Globo.com](http://www.globo.com/) (Jan 2013-Jun 2014), the Internet branch of Organizações Globo, the biggest media conglomerate in Latin America. 
+  * [MTA Sztaki](http://sztaki.hu), by hosting the current production server for the internationalized statistical backend.
+  * [Globo.com](http://www.globo.com/) (Jan 2013-Jun 2014), the Internet branch of Organizações Globo, the biggest media conglomerate in Latin America. ![Globo.com](http://s.glbimg.com/en/ho/static/globocom2012/img/gcom_marca_og.jpg)
   * Intrinsic Ltda. (March 2013- Jun 2014), a Brazilian-based company offering solutions in the area of information extraction and semantic web.
   * Google Summer of Code 2012 (4 students) and 2013 (2 students), 2014 and 2015.
   * The European Commission through the projects:
