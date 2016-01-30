@@ -1,7 +1,7 @@
 ***
 
 **Important note:** This page explains how to create a Spotlight model on your own server. 
-This is a detailed tutorial to explain each step, however a fully automated script for these steps can be found [here](https://github.com/jodaiber/model-quickstarter).
+This is a detailed tutorial to explain each step and is **partially outdated**. A fully automated and up-to-date script for these steps can be found [here](https://github.com/dbpedia-spotlight/model-quickstarter).
 
 ***
 
