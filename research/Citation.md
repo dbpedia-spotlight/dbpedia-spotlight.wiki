@@ -1,7 +1,3 @@
-##Statistical
-
-(This is the current version, which is powering the demonstrations)
-
 If you use this work in your research, please cite:
 
 Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency and Accuracy in Multilingual Entity Extraction](http://jodaiber.de/doc/entity.pdf). *Proceedings of the 9th International Conference on Semantic Systems (I-Semantics)*. Graz, Austria, 4–6 September 2013. 
@@ -16,9 +12,9 @@ Joachim Daiber, Max Jakob, Chris Hokamp, Pablo N. Mendes [Improving Efficiency a
 }
 ```
 
-##Lucene
+##Lucene version
 
-If you use this work on your research, please cite:
+For the older, Lucene-based version (not used in public endpoints or demos).
 
 Pablo N. Mendes, Max Jakob, Andrés García-Silva and Christian Bizer. [DBpedia Spotlight: Shedding Light on the Web of Documents](http://www.wiwiss.fu-berlin.de/en/institute/pwo/bizer/research/publications/Mendes-Jakob-GarciaSilva-Bizer-DBpediaSpotlight-ISEM2011.pdf). *Proceedings of the 7th International Conference on Semantic Systems (I-Semantics)*. Graz, Austria, 7–9 September 2011. 
 
