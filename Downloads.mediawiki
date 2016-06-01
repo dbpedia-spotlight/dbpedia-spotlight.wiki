@@ -14,6 +14,10 @@ As our development progresses, the system may require different datasets to enab
 
 Furthermore, we we rely on some DBpedia datasets for the generation of dictionaries and resource types, among other information. They that can be downloaded at http://dbpedia.org/downloads.
 
+=== Latest release ===
+
+See http://spotlight.sztaki.hu/downloads/
+
 === Release 0.4 ===
 
 If you would like to run DBpedia Spotlight in your server, you will need data from the two files below:
