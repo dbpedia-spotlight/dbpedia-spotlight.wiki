@@ -23,7 +23,7 @@ Please install Maven3. Builds with Maven2 are not supported any more.
 You will need to set up M2_HOME (yes, even if it is Maven3) as an environment variable in your `~/.bashrc` and/or `~/.profile`, or the path to your Maven home directory in IDEA under File > Settings > Maven > Maven home directory
 
 ## Checkout Code
-VCS > Checkout from version control > Git > git@github.com:dbpedia-spotlight/dbpedia-spotlight.git
+VCS > Checkout from version control > Git > https://github.com/dbpedia-spotlight/dbpedia-spotlight.git
 
 ## Create project
 File > New project... > Import project from external model > Maven > Root directory: $PATH_TO_DBPEDIA_SPOTLIGHT_CODE
