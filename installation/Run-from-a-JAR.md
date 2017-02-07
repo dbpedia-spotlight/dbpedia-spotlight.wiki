@@ -10,10 +10,10 @@ The commands below will help you to obtain a pre-packaged lightweight deployment
 
 **Lucene**:
     
-    wget http://spotlight.dbpedia.org/download/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip
+    wget http://wifo5-04.informatik.uni-mannheim.de/downloads/release-0.6/dbpedia-spotlight-quickstart-0.6.5.zip
     unzip dbpedia-spotlight-quickstart-0.6.5.zip
     cd dbpedia-spotlight-quickstart-0.6.5/
-    ./run.sh
+    source run.sh
 
 Older jars are downloadable from: https://github.com/dbpedia-spotlight/dbpedia-spotlight/downloads
 
