@@ -23,7 +23,7 @@
 
 **Lucene backend**
 - [Introduction][introduction-lucene]
-- [Downloads][lucenedownloads]
+- [Downloads](http://lucene.dbpedia-spotlight.org)
 - [Architecture][lucene-architecture]
 - [Internationalization][internacionalization-lucene]
 - [Web service parameters / API][lucene-web-service-parameters]
