@@ -13,7 +13,6 @@
 - [Licenses][licenses]
 - [Researcher][publications]
 - [How to cite][citation]
-- [Support and Feedback][support-feedback]
 - [Troubleshooting][troubleshooting]
 
 **Statistical backend**
