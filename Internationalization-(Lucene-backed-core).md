@@ -2,8 +2,6 @@ Authors:
 * Sandro Coelho ([@sandroacoelho](https://github.com/sandroacoelho))
 * Pablo Mendes ([@pablomendes](https://github.com/pablomendes))
 
-**TODO**: Move files from dropbox to github
-
 ## Summary
 
 You only need to add your language-specific config to download.sh and indexing.properties, close your eyes, execute the commands and hope for the best.
