@@ -15,7 +15,7 @@
 
 **Statistical backend**
 - [Introduction][introduction-statistical]
-- [Downloads][statdownloads]
+- [Downloads](http://model.dbpedia-spotlight.org)
 - [Raw data][rawdata]
 - [Architecture][statarchitecture]
 - [Internationalization][Internacionalization-statistical]
