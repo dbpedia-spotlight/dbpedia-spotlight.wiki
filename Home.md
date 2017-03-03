@@ -20,7 +20,7 @@ If you are a **developer**:
 * Want to [use the tool with your own data](wiki/Data-generation-manual) or help with [internationalization](wiki/Internationalization)?
 
 If you are a **researcher**:
-* [[Publications]]
+* [Publications](http://www.dbpedia-spotlight.org/publications)
 * [[Known uses]]
 * [[Related work]]
 * If you use this work on your research, please see the citation note below.
