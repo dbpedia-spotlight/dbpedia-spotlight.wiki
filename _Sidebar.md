@@ -11,8 +11,6 @@
 - [Installation][installation]
 - [Internationalization][internacionalization]
 - [Licenses][licenses]
-- [Researcher][publications]
-- [How to cite][citation]
 - [Troubleshooting][troubleshooting]
 
 **Statistical backend**
