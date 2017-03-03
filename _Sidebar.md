@@ -15,7 +15,6 @@
 - [How to cite][citation]
 - [Support and Feedback][support-feedback]
 - [Troubleshooting][troubleshooting]
-- [Team][team]
 - [Acknowledgements][acknowledgements]
 
 **Statistical backend**
