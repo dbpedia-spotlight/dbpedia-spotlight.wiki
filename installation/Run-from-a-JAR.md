@@ -53,8 +53,10 @@ Now you can study more about how to call your newly installed [Web Service](Web-
 
 ## Upgrade your models
 
-**Model**:
+You can download the newest models from: 
 
-We offer only the complete model with this option. You can download the newest models from  http://model.dbpedia-spotlight.org
+Model Backend -  [http://model.dbpedia-spotlight.org](http://model.dbpedia-spotlight.org)
+
+Lucene Backend - [http://lucene.dbpedia-spotlight.org](http://lucene.dbpedia-spotlight.org)
 
 
