@@ -11,7 +11,7 @@ External dependencies:
   * LingPipe 4.0.0, providing the string matching implementation used for the Spotter module.
 
 ## System Requirements
-  * Java 1.6+
+  * Java 1.7+
   * Scala 2.9+
   * Spotlight JAR  
   * Spotlight Library JARs  
