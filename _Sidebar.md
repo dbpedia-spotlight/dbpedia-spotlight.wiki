@@ -9,7 +9,6 @@
 - [User's manual][users_manual]
 - [Web application][web-application]
 - [Installation][installation]
-- [Internationalization][internacionalization]
 - [Licenses][licenses]
 - [Troubleshooting][troubleshooting]
 
