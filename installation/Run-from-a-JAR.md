@@ -19,7 +19,22 @@ tar xzf en.tar.gz
 
 java -jar dbpedia-spotlight-latest.jar en http://localhost:2222/rest
 ```
-   
+
+
+
+**Lucene**:
+       
+```
+wget http://lucene.dbpedia-spotlight.org/dbpedia-spotlight-latest.jar
+
+wget http://lucene.dbpedia-spotlight.org/latest_models/en.tar.gz
+
+tar xzf en.tar.gz
+
+java -jar dbpedia-spotlight-latest.jar en http://localhost:2222/rest
+```   
+
+Or maybe you want try [DBpedia Spotlight docker](https://github.com/dbpedia-spotlight/spotlight-docker)
 
 
 ## Test your installation
