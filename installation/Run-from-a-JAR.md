@@ -10,14 +10,16 @@ The commands below will help you to obtain a pre-packaged lightweight deployment
 
 **Model**:
        
+```
 wget http://model.dbpedia-spotlight.org/dbpedia-spotlight-latest.jar
+
 wget http://model.dbpedia-spotlight.org/latest_models/en.tar.gz
+
 tar xzf en.tar.gz
+
 java -jar dbpedia-spotlight-latest.jar en http://localhost:2222/rest
-
-
-**Lucene**:
-    
+```
+   
 
 
 ## Test your installation
