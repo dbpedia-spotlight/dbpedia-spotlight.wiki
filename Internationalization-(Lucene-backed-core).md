@@ -2,6 +2,11 @@ Authors:
 * Sandro Coelho ([@sandroacoelho](https://github.com/sandroacoelho))
 * Pablo Mendes ([@pablomendes](https://github.com/pablomendes))
 
+
+
+See more at [https://github.com/dbpedia-spotlight/lucene-quickstarter](https://github.com/dbpedia-spotlight/lucene-quickstarter)
+
+
 ## Summary
 
 You only need to add your language-specific config to download.sh and indexing.properties, close your eyes, execute the commands and hope for the best.
