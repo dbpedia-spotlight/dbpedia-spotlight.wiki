@@ -13,7 +13,7 @@
 - [Licenses][licenses]
 - [Troubleshooting][troubleshooting]
 
-**Statistical backend**
+**Model backend**
 - [Introduction][introduction-statistical]
 - [Downloads](http://model.dbpedia-spotlight.org)
 - [Raw data][rawdata]
