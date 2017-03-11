@@ -33,7 +33,7 @@
 
 - [How to join the community][joining-the-community]
 - [How to contribute][contributing]
-- [Google Summer of Code - GSoC][gsoc-2012-about]
+- [Google Summer of Code - GSoC][gsoc]
 
 [users-manual]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/User's-manual "User's manual"
 [lucene-architecture]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Lucene---Architecture "Luceene Architecture"
