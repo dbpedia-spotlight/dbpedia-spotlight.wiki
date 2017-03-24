@@ -1,6 +1,6 @@
 ***
 
-* **[Download the raw data here](http://spotlight.sztaki.hu/downloads/raw/)**
+* **[Download the raw data here](http://model.dbpedia-spotlight.org/latest_data/)**
 
 ***
 
