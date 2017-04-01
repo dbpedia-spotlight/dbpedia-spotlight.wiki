@@ -34,7 +34,7 @@ If you want to use DBpedia Spotlight in your Java/Scala code, take a look at cor
 ## Online Usage
 
 ### Web Application
-The Web Application is located at <http://dbpedia-spotlight.github.io/demo/>.
+The Web Application is located at <http://demo.dbpedia-spotlight.org>.
 
 ### Web Service
 The Web Service is explained in detail at [Web Service](Web-service "Web service").
