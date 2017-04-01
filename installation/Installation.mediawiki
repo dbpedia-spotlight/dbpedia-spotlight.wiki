@@ -5,8 +5,8 @@ You can run [http://spotlight.dbpedia.org DBpedia Spotlight] from the comfort of
 
 
 We distribute a small amount of data along with source code, so that you can just download and test the tool immediately. However, if you would like to run a complete version of the service, please check the links below.
-*'''Lucene''':  you will need to [[Downloads|http://lucene.dbpedia-spotlight.org]] some larger datasets (spotter dictionary, spotter selectors, disambiguation index, dbpedia resource types, etc.) 
-*'''Model''': http://model.dbpedia-spotlight.org
+*'''Lucene''':  you will need to [[Downloads|http://downloads.dbpedia-spotlight.org]] some larger datasets (spotter dictionary, spotter selectors, disambiguation index, dbpedia resource types, etc.) 
+*'''Model''': http://downloads.dbpedia-spotlight.org
 
 If you would like to run DBpedia Spotlight form an IDE, please see:
 * [[Setting-up-IntelliJ-IDEA]] (preferred for the Scala plugin maturity)
