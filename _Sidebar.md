@@ -14,7 +14,7 @@
 
 **Model backend**
 - [Introduction][introduction-statistical]
-- [Downloads](http://model.dbpedia-spotlight.org)
+- [Downloads](http://downloads.dbpedia-spotlight.org)
 - [Raw data][rawdata]
 - [Architecture][statarchitecture]
 - [Internationalization][Internacionalization-statistical]
@@ -22,7 +22,7 @@
 
 **Lucene backend**
 - [Introduction][introduction-lucene]
-- [Downloads](http://lucene.dbpedia-spotlight.org)
+- [Downloads](http://downloads.dbpedia-spotlight.org)
 - [Architecture][lucene-architecture]
 - [Internationalization][internacionalization-lucene]
 - [Web service parameters / API][lucene-web-service-parameters]
