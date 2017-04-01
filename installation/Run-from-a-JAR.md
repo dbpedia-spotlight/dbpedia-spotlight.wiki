@@ -15,7 +15,7 @@ wget http://downloads.dbpedia-spotlight.org/spotlight/dbpedia-spotlight-latest.j
 
 wget http://downloads.dbpedia-spotlight.org/en/2016-04/model/en.tar.gz
 
-tar xzf en.tar.gz
+tar xzf 2016-04-en.tar.gz
 
 java -jar dbpedia-spotlight-latest.jar en http://localhost:2222/rest
 ```
