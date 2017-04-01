@@ -11,9 +11,9 @@ The commands below will help you to obtain a pre-packaged lightweight deployment
 **Model**:
        
 ```
-wget http://model.dbpedia-spotlight.org/dbpedia-spotlight-latest.jar
+wget http://downloads.dbpedia-spotlight.org/spotlight/dbpedia-spotlight-latest.jar
 
-wget http://model.dbpedia-spotlight.org/latest_models/en.tar.gz
+wget http://downloads.dbpedia-spotlight.org/en/2016-04/model/en.tar.gz
 
 tar xzf en.tar.gz
 
@@ -25,9 +25,9 @@ java -jar dbpedia-spotlight-latest.jar en http://localhost:2222/rest
 **Lucene**:
        
 ```
-wget http://lucene.dbpedia-spotlight.org/dbpedia-spotlight-latest.jar
+wget http://downloads.dbpedia-spotlight.org/spotlight/dbpedia-spotlight-latest.jar
 
-wget http://lucene.dbpedia-spotlight.org/latest_models/en.tar.gz
+wget http://downloads.dbpedia-spotlight.org/en/2016-04/lucene/2016-04-en.tar.gz
 
 tar xzf en.tar.gz
 
@@ -55,8 +55,8 @@ Now you can study more about how to call your newly installed [Web Service](Web-
 
 You can download the newest models from: 
 
-Model Backend -  [http://model.dbpedia-spotlight.org](http://model.dbpedia-spotlight.org)
+Model and Lucene Backend -  [http://downloads.dbpedia-spotlight.org](http://downloads.dbpedia-spotlight.org)
 
-Lucene Backend - [http://lucene.dbpedia-spotlight.org](http://lucene.dbpedia-spotlight.org)
+
 
 
