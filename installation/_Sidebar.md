@@ -5,11 +5,9 @@
 **Installation** 
 
 - [Installation][installation]
-- [Debian package][debian-how-to]
 - [Run from a JAR][run-from-jar]
 - [Run from Java or Scala](Run-from-Java-or-Scala)
 - [Build from Source with Maven][build-from-source-with-maven]
-- [WAR Files/Tomcat][tomcat]
 
 
 _Tools_
@@ -26,7 +24,6 @@ _Tools_
 [setting-up-eclipse]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Setting-up-eclipse "Setting-up-eclipse"
 [installation]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Installation "Installation"
 [run-from-jar]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Run-from-a-JAR "Run from a jar"
-[tomcat]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Tomcat "Tomcat"
 
 
 
