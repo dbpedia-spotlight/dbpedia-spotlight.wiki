@@ -35,7 +35,7 @@
 > * Spanish; 
 > * Swedish;
 > * Turkish.
-
+>
 > To use it, follow the steps in [**How to run** section](https://github.com/dbpedia-spotlight/spotlight-docker)
 
 ### Where do I find the precompiled models?
