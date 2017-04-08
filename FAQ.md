@@ -1,5 +1,5 @@
 ### What is **DBpedia**?
-> **DBpedia** is a crowd-sourced community effort to extract structured information from **Wikipedia** and make this information available on the Web. **DBpedia** allows you to ask sophisticated queries against **Wikipedia** and link these data to the different datasets on the Web. Furthermore, it might inspire new mechanisms for navigating, linking, and improving the encyclopedia itself. See more at [dbpedia.org](http://www.dbpedia.org)
+> **DBpedia** is a crowd-sourced community effort to extract structured information from **Wikipedia** and make this information available on the Web. **DBpedia** allows you to ask sophisticated queries against **Wikipedia** and link these data to the different datasets on the Web. Furthermore, it might inspire new mechanisms for navigating, linking, and improving the encyclopedia itself. See more at [dbpedia.org](http://www.dbpedia.org).
 
 ### What is **DBpedia Spotlight**?
 
@@ -36,7 +36,7 @@
 > * Swedish;
 > * Turkish.
 >
-> To use it, follow the steps in [**How to run** section](https://github.com/dbpedia-spotlight/spotlight-docker)
+> To use it, follow the steps in [**How to run** section](https://github.com/dbpedia-spotlight/spotlight-docker).
 
 ### Where do I find the precompiled models?
 
@@ -45,8 +45,8 @@
 ### Where can I find the tools to build the models?
 
 > The process of constructing models are available in **Docker** by approach - **Model** and **Lucene**. The instructions are available in the following links:
-> * Model: [https://github.com/dbpedia-spotlight/model-quickstarter](https://github.com/dbpedia-spotlight/model-quickstarter)
-> * Lucene: [https://github.com/dbpedia-spotlight/lucene-quickstarter](https://github.com/dbpedia-spotlight/lucene-quickstarter)
+> * [Model - https://github.com/dbpedia-spotlight/model-quickstarter](https://github.com/dbpedia-spotlight/model-quickstarter);
+> * [Lucene - https://github.com/dbpedia-spotlight/lucene-quickstarter](https://github.com/dbpedia-spotlight/lucene-quickstarter).
 
 ## What can I do to get better results in annotations?
 	
