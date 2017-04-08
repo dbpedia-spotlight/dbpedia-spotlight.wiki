@@ -40,7 +40,7 @@
 
 ### Where do I find the precompiled models?
 
-> Precompiled models are available by language - **DBpedia** version - **Spotlight** approach (**Model** or **Lucene**) at our [download page](http://downloads.dbpedia-spotlight.org)
+> Precompiled models are available by language - **DBpedia** version - **Spotlight** approach (**Model** or **Lucene**) at our [download page](http://downloads.dbpedia-spotlight.org).
 
 ### Where can I find the tools to build the models?
 
