@@ -3,7 +3,7 @@
 
 ### What is **DBpedia Spotlight**?
 
-> **DBpedia Spotlight is a tool** for automatically annotating mentions of DBpedia resources in text, providing a solution for linking unstructured information sources to the **Linked Open Data cloud** through **DBpedia**. Currently, **DBpedia Spotlight** contains two approaches: **Model** and **Lucene**. 
+> **DBpedia Spotlight** is a tool for automatically annotating mentions of DBpedia resources in text, providing a solution for linking unstructured information sources to the **Linked Open Data cloud** through **DBpedia**. Currently, **DBpedia Spotlight** contains two approaches: **Model** and **Lucene**. 
 >
 > The **Model** was described in the article "Improving Efficiency and Accuracy in Multilingual Entity Extraction" in the Proceedings of the 9th International Conference on Semantic Systems (*I-Semantics 2013*). 
 >
