@@ -44,7 +44,7 @@
 
 ### Where can I find the tools to build the models?
 
-> The process of constructing models are available in Docker by approach - Model and Lucene. The instructions are available in the following links:
+> The process of constructing models are available in **Docker** by approach - **Model** and **Lucene**. The instructions are available in the following links:
 > * Model: [https://github.com/dbpedia-spotlight/model-quickstarter](https://github.com/dbpedia-spotlight/model-quickstarter)
 > * Lucene: [https://github.com/dbpedia-spotlight/lucene-quickstarter](https://github.com/dbpedia-spotlight/lucene-quickstarter)
 
@@ -73,9 +73,9 @@
 >
 > This list is not limited to these languages. You can help expand this list by following our internationalization guide at [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization ](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Internationalization)
 
-### What are the applications of DBpedia Spotlight?
+### What are the applications of **DBpedia Spotlight**?
 
-> You can from enrich content through mashups such as in [RDFaCE](http://aksw.org/Projects/RDFaCE.html){:target="_blank"} or [mEducator](http://www.meducator.net/), create applications for information catalogers like in media companies or even use the generated data to improve search engines.
+> You can from enrich content through mashups such as in [RDFaCE](http://aksw.org/Projects/RDFaCE.html) or [mEducator](http://www.meducator.net/), create applications for information catalogers like in media companies or even use the generated data to improve search engines.
 
 ### What are the differences in the models available? what does "en_2+2" stands for?
 > The numbers in the model names stand for cut-offs in terms of counts, so 2+3 stands for: minimum count of a surface form=2, minimum count of a context word=3.
