@@ -54,7 +54,7 @@
 
 ## How do I build a template with my own data?
 
-> We have created a specific guide for this integration task. Visit Data Integration at [https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data_Integration](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data_Integration)
+> We have created a specific guide for this integration task. Visit [Data Integration](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Data_Integration) page.
 
 ## Which languages are supported?
 
