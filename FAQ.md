@@ -1,4 +1,3 @@
-<!-- .slide: style="text-align: left;"> -->  
 ### What is DBpedia?
 > DBpedia is a crowd-sourced community effort to extract structured information from Wikipedia and make this information available on the Web. DBpedia allows you to ask sophisticated queries against Wikipedia, and to link the different data sets on the Web to Wikipedia data. Furthermore, it might inspire new mechanisms for navigating, linking, and improving the encyclopedia itself. Se more at [dbpedia.org](http://www.dbpedia.org)
 
