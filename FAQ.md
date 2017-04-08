@@ -22,7 +22,7 @@
 
 ### I want to install the tool. How do I do?
 	
-> The easiest way to install the tool is via **Docker**. Our images are periodically constructed and hosted in the docker hub. Currently, images are available in the following languages:
+> The easiest way to install the tool is via **Docker**. Our images are periodically constructed and hosted in the [Docker Hub](http://hub.docker.com). Currently, images are available in the following languages:
 > * Danish;
 > * Dutch;
 > * English;
