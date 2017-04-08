@@ -11,6 +11,7 @@
 - [Installation][installation]
 - [Licenses][licenses]
 - [Troubleshooting][troubleshooting]
+- [FAQ][FAQ]
 
 **Model backend**
 - [Introduction][introduction-statistical]
