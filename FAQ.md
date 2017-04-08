@@ -84,8 +84,8 @@
 
 ### Why the disambiguation:
 
-> #### 1. Does it work as expected in short texts?
+> #### - Does it work as expected in short texts?
 > The models are probabilistic and rely on the context of the text used. The greater the content - in words - the more efficient the disambiguation process, thus increasing the assertiveness of the provided links.
-> #### 2. Does it produce some false positives?
+> #### - Does it produce some false positives?
 > Even with sophisticated templates used for disambiguation sometimes may appear links that are not related to the subject matter. This shows how compelling and complex it is to categorize and select the right information. You can work around this problem by increasing the confidence parameter.
 
