@@ -30,6 +30,8 @@
 - [GSoC - Guidelines](http://wiki.dbpedia.org/gsoc)
 - [GSoC 2013](GSoC 2013)
 - [GSoC 2012](GSoC 2012)
+
+
 [users-manual]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/User's-manual "User's manual"
 [lucene-architecture]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Lucene---Architecture "Luceene Architecture"
 [gsoc-2012-about]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/GSoC2012 "GSoC2012 About"
