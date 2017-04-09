@@ -1,6 +1,6 @@
 Requirements
 * Java 1.7+
-* Scala 2.9+
+* Scala 2.10+
 * Maven (see note on versions below)
 * Git
 * RAM of appropriate size for the spotter lexicon you need
