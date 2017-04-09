@@ -10,8 +10,6 @@ If you are using Linux, you may have some difficulty to install the jdk. So foll
 http://www.webupd8.org/2011/09/how-to-install-oracle-java-7-jdk-in.html
 
 
-(The guide below was created using version 11.1.1 of IDEA.)
-
 ## Install the Scala Plugin
 On the start screen (when all projects are closed), on the top right corner:
 
