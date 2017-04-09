@@ -1,5 +1,5 @@
 Requirements
-* Java 1.6+
+* Java 1.7+
 * Scala 2.9+
 * Maven (see note on versions below)
 * Git
