@@ -21,14 +21,6 @@
 - [Internationalization][Internacionalization-statistical]
 - [Web service parameters  / API][statistical-web-service-parameters]
 
-**Lucene backend**
-- [Introduction][introduction-lucene]
-- [Downloads](http://downloads.dbpedia-spotlight.org)
-- [Architecture][lucene-architecture]
-- [Internationalization][internacionalization-lucene]
-- [Web service parameters / API][lucene-web-service-parameters]
-- [Splitting occurrences into topics][splitting-occurrences-into-topics]
-
 **Developers** 
 
 - [How to join the community][joining-the-community]
