@@ -19,7 +19,7 @@
 - [Raw data][rawdata]
 - [Architecture][statarchitecture]
 - [Internationalization][Internacionalization-statistical]
-- [Web service parameters  / API][statistical-web-service-parameters]
+- [Web service parameters][statistical-web-service-parameters]
 
 **Developers** 
 
