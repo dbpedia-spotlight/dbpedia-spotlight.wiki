@@ -22,7 +22,7 @@ Selects all entities that have a percentageOfSecondRank greater than the square 
 
 '''Parameter type''': number(double)
 
-'''Default value''': 0.1
+'''Default value''': 0.5
 
 
 
