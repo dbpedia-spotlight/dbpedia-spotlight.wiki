@@ -27,7 +27,7 @@
 - [How to contribute][contributing]
 
 **Google Summer of Code - GSoC**
-- [GSoC - Guidelines][GSoC - Guidelines]
+- [GSoC - Guidelines]
 
 [users-manual]: https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/User's-manual "User's manual"
 [lucene-architecture]:https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Lucene---Architecture "Luceene Architecture"
