@@ -14,7 +14,7 @@
 - [FAQ](faq)
 
 **Model backend**
-- [Introduction][introduction-statistical]
+- [Introduction](https://pdfs.semanticscholar.org/196d/7e0a43587b0216c47a1ddb8cb1875aa1c1d0.pdf)
 - [Downloads](http://downloads.dbpedia-spotlight.org)
 - [Raw data][rawdata]
 - [Architecture][statarchitecture]
