@@ -1,10 +1,10 @@
-**DBpedia Spotlight** is a tool for annotating mentions of DBpedia concepts in plain text.
+**DBpedia Spotlight** is a tool for annotating mentions of **DBpedia** concepts in plain text.
 
-We offer three basic functions: Annotate, Disambiguate and Candidates (Best K). They can be accessed from a Scala/Java API, REST Web Service and from a user interface on the Web (HTML/Javascript). For the Scala/Java API, there are a number of configuration parameters that can be used to instruct the annotation and disambiguation functions. The classes DefaultAnnotator, DefaultDisambiguator and DefaultParagraphDisambiguator offer the configuration that we found to provide the best results. The configuration interface offers ways to control the quality of the output of the two above tasks.
+We offer three basic functions: **Annotate**, **Disambiguate** and **Candidates** (Best K). They can be accessed from a Scala/Java API, REST Web Service and from a user interface on the Web (HTML/Javascript). For the Scala/Java API, there are a number of configuration parameters that can be used to instruct the annotation and disambiguation functions. 
 
 ## Architecture
 
-The DBpedia Spotlight Architecture is composed by the following modules:
+The **DBpedia Spotlight** architecture is composed of the following modules:
   * **Web application**, a demonstration client (HTML/Javascript interface) that allows users to enter/paste text into a Web browser and visualize the resulting annotated text.
   * **Web Service**, a RESTful/SOAP? Web API that exposes the functionality of annotating and/or disambiguating entities in text.
   * **Annotation Java/Scala API**, exposing the underlying logic that performs the annotation/disambiguation.
@@ -13,23 +13,18 @@ The DBpedia Spotlight Architecture is composed by the following modules:
 
 External dependencies:
   * DBpedia Extraction Framework, (only for the index module) extracting the necessary data from the Wikipedia dumps.
-  * Lucene 2.9.3, providing the low level indexing framework used by DBpedia Spotlight.
-  * LingPipe 4.0.0, providing the string matching implementation used for the Spotter module.
 
 ## System Requirements
-  * Java 1.6+
-  * Scala 2.9+
+  * Java 1.7+
+  * Scala 2.10+
   * Spotlight JAR  
-  * Spotlight Library JARs  
-  * Lucene disambiguation index
-  * Spotter dictionary
   * large RAM to set the heap size big enough for the Spotter (approx. 8G)  
   * Maven 3 for the automagic installation of dependencies.  
   * **Indexing Java/Scala API**, executing the data processing necessary to enable the annotation/disambiguation algorithms used.
 
 ## Programmatic usage
 
-If you want to use DBpedia Spotlight in your Java/Scala code, take a look at core/SpotlightFactory to see how you can create your objects, and then look at rest/Candidates.java to see how you can wire them together.
+If you want to use **DBpedia Spotlight** in your Java/Scala code, take a look at core/SpotlightFactory to see how you can create your objects, and then look at rest/Candidates.java to see how you can wire them together.
 
 ## Online Usage
 
