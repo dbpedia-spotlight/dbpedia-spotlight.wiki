@@ -11,7 +11,7 @@ The commands below will help you to obtain a pre-packaged lightweight deployment
 **Model**:
        
 ```
-wget http://downloads.dbpedia-spotlight.org/spotlight/dbpedia-spotlight-latest.jar
+wget http://downloads.dbpedia-spotlight.org/spotlight/dbpedia-spotlight-1.0.0.jar
 
 wget http://downloads.dbpedia-spotlight.org/2016-04/en/model/en.tar.gz
 
