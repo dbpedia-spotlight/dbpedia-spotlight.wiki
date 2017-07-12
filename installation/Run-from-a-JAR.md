@@ -13,11 +13,11 @@ The commands below will help you to obtain a pre-packaged lightweight deployment
 ```
 wget http://downloads.dbpedia-spotlight.org/spotlight/dbpedia-spotlight-latest.jar
 
-wget http://downloads.dbpedia-spotlight.org/en/2016-04/model/en.tar.gz
+wget http://downloads.dbpedia-spotlight.org/2016-04/en/model/en.tar.gz
 
-tar xzf 2016-04-en.tar.gz
+tar xzf en.tar.gz
 
-java -jar dbpedia-spotlight-latest.jar en http://localhost:2222/rest
+java -jar dbpedia-spotlight-latest.jar en_2+2 http://localhost:2222/rest
 ```
 
 Or maybe you want try [DBpedia Spotlight docker](https://github.com/dbpedia-spotlight/spotlight-docker)
