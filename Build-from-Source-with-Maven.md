@@ -1,5 +1,5 @@
 Requirements
-* Java 1.7+ (see this if you have compile issues - https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/323)
+* Java 1.7+ - see [this](https://github.com/dbpedia-spotlight/dbpedia-spotlight/issues/323) if you have compile issues
 * Scala 2.10+
 * Maven (see note on versions below)
 * Git
