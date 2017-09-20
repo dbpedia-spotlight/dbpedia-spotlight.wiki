@@ -1,6 +1,6 @@
 This page describes the implementations of Explicit Semantic Analysis and Latent Semantic Analysis for DBpedia-Spotlight. Both of these techniques try to capture latent (non-explicit) associations between terms and documents in a corpus, albeit in quite different ways. Both techniques are also useful in eliminating noise from data and compressing large corpora.
 
-##Explicit Semantic Analysis
+## Explicit Semantic Analysis
 The basic intuition behind explicit semantic analysis is that Wikipedia pages represent concepts, and a document can be represented as a vector of Wikipedia concepts with weights indicating their importance or relatedness to the document. In the ESA implementation for DBpedia-Spotlight, we replace Wikipedia pages with DBpedia Resources, but instead of using the text on each Wikipedia page, we use the aggregated context obtained by taking the context around each occurrence of the resource in Wikipedia. 
 
 The tfidf index that is the starting point for ESA is created by [this pig script](https://github.com/chrishokamp/pignlproc/blob/master/examples/indexing/tfidf.pig).
@@ -12,7 +12,7 @@ This disambiguation method requires two special indexes:
 
 In practice, the EsaVectorStore quickly grows very large if no filtering is implemented - thus the indexes had to be filtered at several points to keep things at a manageable size. More on this in the full report.
 
-**How to run the EsaIndexing example:**      
+** How to run the EsaIndexing example:**      
 First download [these directories](https://www.dropbox.com/sh/doyolo4vph4c9t0/obL-WuJH5y), maintaining the file structure.              
 Decompress all compressed files and place both directories in the same location, but maintain the internal directory structure so that you don't have to change any paths in the code.      
 
