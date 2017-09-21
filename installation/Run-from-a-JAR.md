@@ -1,7 +1,7 @@
 This page describes how to run DBpedia Spotlight in your own server by using a pre-packaged JAR. We assume that you are running these commands on a bash command line (Linux) and have wget, curl and java installed.
 
 Requirements
-* Java 1.7
+* Java 1.7 (latest works with 1.8)
 * RAM of appropriate size for the spotter lexicon you need
 
 ## Quickstart
