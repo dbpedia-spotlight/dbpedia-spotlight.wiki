@@ -17,7 +17,7 @@ wget http://downloads.dbpedia-spotlight.org/2016-04/en/model/en.tar.gz
 
 tar xzf en.tar.gz
 
-java -jar dbpedia-spotlight-latest.jar en_2+2 http://localhost:2222/rest
+java -jar dbpedia-spotlight-latest.jar path/to/model/folder/en_2+2 http://localhost:2222/rest
 ```
 
 Or maybe you want try [DBpedia Spotlight docker](https://github.com/dbpedia-spotlight/spotlight-docker)
