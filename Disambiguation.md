@@ -13,7 +13,8 @@ For using the disambiguation web service, try to send a XML in the text field li
   <surfaceForm name="human" offset="151" />
   <surfaceForm name="stem cells" offset="177" />
   <surfaceForm name="hearts" offset="221" />
-</annotation>```
+</annotation>
+```
 
 and use content negotiation (set the Accept: header in the HTTP Request) for different serialization formats: JSON (application/json) RDF (application/rdf+xml) RDFa (application/xhtml+xml).
 
