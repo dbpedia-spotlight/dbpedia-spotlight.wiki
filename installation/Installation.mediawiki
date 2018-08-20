@@ -1,7 +1,7 @@
 You can run [http://spotlight.dbpedia.org DBpedia Spotlight] from the comfort of your own machine in one or many of the following ways:
 * '''Web Service''' (no installation needed). We offer a WADL service descriptor, so with Eclipse or Netbeans you can automagically create a client to call our Web Service. See: [[Web-service|Web Service]]
 * '''JAR'''. We offer a jar with all dependencies included. You can just download it and run from command line. See: [[Run from a Jar]]
-* '''Docker'''. We offer a jar with all dependencies included. You can just download it and run from command line. See: https://github.com/dbpedia-spotlight/spotlight-docker
+* '''Docker'''. We offer a dbpedia spotlight docker. See: https://github.com/dbpedia-spotlight/spotlight-docker
 * '''Maven'''. Our build is mavenized, which means that you can use the scala plugin to run our classes from command line. See: [[Build from Source with Maven]]
 
 
